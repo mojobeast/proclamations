@@ -4,22 +4,24 @@
       "trigger": "minecraft:default_block_use",
       "conditions": {
         "player": {
-          "slots": {
-            "container.*": {
-              "items": "#minecraft:banners"
-            }
-          }
-        },
-        "location": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "block": {
-                "blocks": "minecraft:enchanting_table"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:slots": {
+              "container.*": {
+                "items": "#minecraft:banners"
               }
             }
           }
-        ]
+        },
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "minecraft:enchanting_table"
+            }
+          }
+        }
       }
     }
   },
