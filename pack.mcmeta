@@ -4,7 +4,7 @@
     "pack_format": 121,
     "min_format": 71,
     "max_format": 121,
-    "supported_formats": { "min_inclusive": 71, "max_inclusive": 107 }
+    "supported_formats": { "min_inclusive": 71, "max_inclusive": 121 }
   },
   "overlays": {
     "entries": [
