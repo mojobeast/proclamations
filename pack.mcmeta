@@ -1,9 +1,9 @@
 {
   "pack": {
     "description": "§6Proclamations§r by MojoBeast: Add in-game announcements (using the /title command) to your Survival Mode builds.",
-    "pack_format": 107,
+    "pack_format": 121,
     "min_format": 71,
-    "max_format": 107,
+    "max_format": 121,
     "supported_formats": { "min_inclusive": 71, "max_inclusive": 107 }
   },
   "overlays": {
@@ -33,6 +33,15 @@
         "formats": {
           "min_inclusive": 71,
           "max_inclusive": 101
+        }
+      },
+      {
+        "directory": "pre_26_3",
+        "min_format": 71,
+        "max_format": 107,
+        "formats": {
+          "min_inclusive": 71,
+          "max_inclusive": 107
         }
       }
     ]

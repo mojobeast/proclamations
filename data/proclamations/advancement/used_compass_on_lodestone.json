@@ -3,27 +3,25 @@
     "requirement": {
       "trigger": "minecraft:item_used_on_block",
       "conditions": {
-        "location": [
-          {
-            "condition": "minecraft:all_of",
-            "terms": [
-              {
-                "condition": "minecraft:match_tool",
-                "predicate": {
-                  "items": "minecraft:compass"
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "predicate": {
+                "items": "minecraft:compass"
+              },
+              "type": "minecraft:match_tool"
+            },
+            {
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:lodestone"
                 }
               },
-              {
-                "condition": "minecraft:location_check",
-                "predicate": {
-                  "block": {
-                    "blocks": "minecraft:lodestone"
-                  }
-                }
-              }
-            ]
-          }
-        ]
+              "type": "minecraft:location_check"
+            }
+          ]
+        }
       }
     }
   },
